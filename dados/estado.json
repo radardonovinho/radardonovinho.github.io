@@ -252,11 +252,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELI2E": "2026-12-05T12:00:07+00:00",
-   "Mercado Livre|MELIAP": "2026-12-05T12:00:07+00:00",
-   "Mercado Livre|MELIXV": "2026-12-05T12:00:07+00:00",
-   "Mercado Livre|LARCONECTADO": "2026-12-05T12:01:24+00:00",
-   "Mercado Livre|VOLTAAQUI25": "2026-12-05T12:01:24+00:00",
    "Mercado Livre|MELIH3": "2026-12-05T15:00:06+00:00",
    "Mercado Livre|MELIDK": "2026-12-05T16:00:06+00:00",
    "Mercado Livre|MELI7A": "2026-12-05T18:00:06+00:00",
@@ -683,7 +678,11 @@
    "Mercado Livre|LEVEAGORA25": "2026-12-11T12:35:14+00:00",
    "Magalu|LU350": "2026-12-08T19:43:10+00:00",
    "|GVGTEC": "2026-12-07T21:04:40+00:00",
-   "|BR20": "2026-12-07T21:04:40+00:00"
+   "|BR20": "2026-12-07T21:04:40+00:00",
+   "Mercado Livre|VALEHOJEMELI": "2026-12-14T12:00:56+00:00",
+   "Mercado Livre|CORREAQUI": "2026-12-14T12:00:35+00:00",
+   "Mercado Livre|MELIRO": "2026-12-14T12:00:15+00:00",
+   "Mercado Livre|0HMELI": "2026-12-14T12:00:15+00:00"
   },
   "ligado": true
  },
