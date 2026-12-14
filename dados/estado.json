@@ -252,7 +252,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELILX": "2026-12-05T03:00:13+00:00",
    "Amazon|SAIU": "2026-12-05T11:20:17+00:00",
    "Mercado Livre|MELI2E": "2026-12-05T12:00:07+00:00",
    "Mercado Livre|MELIAP": "2026-12-05T12:00:07+00:00",
@@ -684,7 +683,8 @@
    "Mercado Livre|ATIVO": "2026-12-07T22:01:32+00:00",
    "Mercado Livre|ECONOMIZAMELI": "2026-12-08T21:22:04+00:00",
    "Mercado Livre|MINUTOS": "2026-12-08T02:34:29+00:00",
-   "Mercado Livre|RESGATEM": "2026-12-07T22:00:43+00:00"
+   "Mercado Livre|RESGATEM": "2026-12-07T22:00:43+00:00",
+   "Mercado Livre|4EMELI": "2026-12-14T03:00:11+00:00"
   },
   "ligado": true
  },
