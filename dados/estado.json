@@ -258,7 +258,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELI0R": "2026-12-07T15:00:05+00:00",
    "Mercado Livre|Y5MELI": "2026-12-07T16:00:12+00:00",
    "Magalu|FERIAS20": "2026-12-07T16:04:53+00:00",
    "Magalu|VIRADA120": "2026-12-07T18:01:41+00:00",
@@ -706,7 +705,10 @@
    "AliExpress|AEDEZ10": "2026-12-16T13:43:53+00:00",
    "Magalu|INFLU200": "2026-12-09T23:01:18+00:00",
    "Magalu|INFLU100": "2026-12-09T22:54:49+00:00",
-   "Amazon|SEUNATAL": "2026-12-10T11:50:57+00:00"
+   "Amazon|SEUNATAL": "2026-12-10T11:50:57+00:00",
+   "Shopee|BR1ND3F3L1Z": "2026-12-16T15:00:34+00:00",
+   "Mercado Livre|BSJMEL1": "2026-12-16T15:00:29+00:00",
+   "Mercado Livre|NBKP10": "2026-12-16T15:00:29+00:00"
   },
   "ligado": true
  },
