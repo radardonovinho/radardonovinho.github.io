@@ -258,21 +258,9 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|OFERTATECHCASA": "2026-12-07T12:00:06+00:00",
-   "Mercado Livre|UDMELI": "2026-12-07T12:00:05+00:00",
-   "Mercado Livre|0UMELI": "2026-12-07T12:00:05+00:00",
    "Mercado Livre|ESPORTES": "2026-12-07T12:08:25+00:00",
    "Amazon|SEUNATAL": "2026-12-07T12:03:36+00:00",
    "Magalu|ELFO150": "2026-12-07T12:03:18+00:00",
-   "Mercado Livre|CANTONOVO": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|LOOKDODIA": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|PELEILUMINADA": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|HORADABRINCADEIRA": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|VIDASAUDAVEL": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|BASEFORTE": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|GARAGEMPRO": "2026-12-07T12:01:34+00:00",
-   "Mercado Livre|PROMOMELI": "2026-12-07T12:01:15+00:00",
-   "Mercado Livre|CUPOMRELAMPAGO": "2026-12-07T12:00:50+00:00",
    "Amazon|CASANATAL40": "2026-12-07T12:22:07+00:00",
    "Mercado Livre|MELI0R": "2026-12-07T15:00:05+00:00",
    "Mercado Livre|Y5MELI": "2026-12-07T16:00:12+00:00",
@@ -699,7 +687,11 @@
    "|USEM": "2026-12-09T16:15:07+00:00",
    "|PERCAM": "2026-12-09T16:15:07+00:00",
    "|PRECISANDO": "2026-12-09T16:15:07+00:00",
-   "Amazon|NATALFELIZ": "2026-12-11T15:49:28+00:00"
+   "Amazon|NATALFELIZ": "2026-12-11T15:49:28+00:00",
+   "Mercado Livre|MELIMAISTECH": "2026-12-16T12:00:43+00:00",
+   "Mercado Livre|JMELIL18": "2026-12-16T12:00:04+00:00",
+   "Mercado Livre|M26ELI": "2026-12-16T12:00:04+00:00",
+   "Mercado Livre|SHJDMEL17": "2026-12-16T12:00:04+00:00"
   },
   "ligado": true
  },
