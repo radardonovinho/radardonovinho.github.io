@@ -258,10 +258,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Magalu|VIRADA120": "2026-12-07T18:01:41+00:00",
-   "Mercado Livre|KFMELI": "2026-12-07T18:00:08+00:00",
-   "Mercado Livre|MELI4J": "2026-12-07T18:00:08+00:00",
-   "Mercado Livre|02MELI": "2026-12-07T18:00:08+00:00",
    "Magalu|PAYDAY150": "2026-12-07T18:14:26+00:00",
    "KaBuM!|GARANTEJA": "2026-12-07T19:47:21+00:00",
    "Magalu|HOHOHO220": "2026-12-07T20:02:54+00:00",
@@ -717,7 +713,10 @@
    "KaBuM!|DRAMOFF15": "2026-12-16T14:18:53+00:00",
    "Shopee|MICROSITE": "2026-12-16T17:00:25+00:00",
    "Shopee|COREIA": "2026-12-16T17:00:25+00:00",
-   "KaBuM!|10ZINHO": "2026-12-10T11:22:29+00:00"
+   "KaBuM!|10ZINHO": "2026-12-10T11:22:29+00:00",
+   "Mercado Livre|JMLH18": "2026-12-16T18:00:16+00:00",
+   "Mercado Livre|MELIVO": "2026-12-16T18:00:16+00:00",
+   "Mercado Livre|BDMEL18": "2026-12-16T18:00:16+00:00"
   },
   "ligado": true
  },
