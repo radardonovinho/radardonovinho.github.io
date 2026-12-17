@@ -260,9 +260,6 @@
   "vistos": {
    "Amazon|APROVEITA50": "2026-12-08T22:18:57+00:00",
    "Mercado Livre|MEGADESCONTO": "2026-12-08T21:17:12+00:00",
-   "Magalu|PAYDAY100OFF": "2026-12-08T21:06:00+00:00",
-   "Magalu|PAYDAY200": "2026-12-08T21:06:00+00:00",
-   "Magalu|300PAYDAY": "2026-12-08T21:06:00+00:00",
    "Mercado Livre|MELI81": "2026-12-09T03:00:13+00:00",
    "Mercado Livre|POUPAMAIS": "2026-12-08T21:22:04+00:00",
    "Mercado Livre|ECONOMIANOML": "2026-12-09T11:53:24+00:00",
@@ -713,7 +710,8 @@
    "Mercado Livre|LAROCHE15OFF": "2026-12-17T20:09:11+00:00",
    "Mercado Livre|CERAVE15OFF": "2026-12-17T20:09:11+00:00",
    "AliExpress|TDP3": "2026-12-11T00:27:08+00:00",
-   "AliExpress|IFPS38KE": "2026-12-11T02:12:13+00:00"
+   "AliExpress|IFPS38KE": "2026-12-11T02:12:13+00:00",
+   "AliExpress|IFPUZUQ6": "2026-12-11T00:27:08+00:00"
   },
   "ligado": true
  },
