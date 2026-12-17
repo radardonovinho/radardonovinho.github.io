@@ -258,7 +258,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Magalu|RENA50": "2026-12-08T00:02:22+00:00",
    "Mercado Livre|MELIXY": "2026-12-08T03:00:15+00:00",
    "Mercado Livre|MELIPROMOJA": "2026-12-08T11:48:50+00:00",
    "Mercado Livre|OFFPRATECHCASA": "2026-12-08T12:00:15+00:00",
@@ -710,7 +709,8 @@
    "Mercado Livre|PELEILUMINADA": "2026-12-10T12:39:59+00:00",
    "|GVGTEC": "2026-12-10T14:58:05+00:00",
    "|BR20": "2026-12-10T14:58:05+00:00",
-   "Mercado Livre|RESGATEM": "2026-12-10T21:59:46+00:00"
+   "Mercado Livre|RESGATEM": "2026-12-10T21:59:46+00:00",
+   "AliExpress|TDP4": "2026-12-10T14:20:04+00:00"
   },
   "ligado": true
  },
