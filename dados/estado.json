@@ -258,7 +258,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIXY": "2026-12-08T03:00:15+00:00",
    "Mercado Livre|MELIPROMOJA": "2026-12-08T11:48:50+00:00",
    "Mercado Livre|OFFPRATECHCASA": "2026-12-08T12:00:15+00:00",
    "Mercado Livre|USMELI": "2026-12-08T12:00:13+00:00",
@@ -717,7 +716,8 @@
    "Mercado Livre|QUANDO": "2026-12-10T22:00:25+00:00",
    "Mercado Livre|ESTIVER": "2026-12-10T22:00:25+00:00",
    "Mercado Livre|ATIVO": "2026-12-10T22:00:25+00:00",
-   "Mercado Livre|MINUTOS": "2026-12-11T02:24:08+00:00"
+   "Mercado Livre|MINUTOS": "2026-12-11T02:24:08+00:00",
+   "Mercado Livre|SJLUME": "2026-12-17T03:00:15+00:00"
   },
   "ligado": true
  },
