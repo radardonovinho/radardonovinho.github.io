@@ -263,8 +263,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Shopee|J4T3VI": "2026-12-09T15:00:23+00:00",
-   "Mercado Livre|MELIM1": "2026-12-09T15:00:07+00:00",
    "Magalu|VRL200": "2026-12-09T15:38:27+00:00",
    "Mercado Livre|MELIFY": "2026-12-09T16:00:33+00:00",
    "Mercado Livre|TOYSPLUS10": "2026-12-09T16:34:13+00:00",
@@ -717,7 +715,10 @@
    "Mercado Livre|MELIVALEMAIS": "2026-12-12T19:04:33+00:00",
    "Mercado Livre|MELIMAISTEMTECH": "2026-12-18T12:04:40+00:00",
    "Mercado Livre|SAMSUNG10OFF": "2026-12-18T13:44:20+00:00",
-   "Mercado Livre|MELIMAISTEMTEC": "2026-12-18T14:13:04+00:00"
+   "Mercado Livre|MELIMAISTEMTEC": "2026-12-18T14:13:04+00:00",
+   "Mercado Livre|B8MELI": "2026-12-18T15:00:12+00:00",
+   "Mercado Livre|TGHMELI": "2026-12-18T15:00:05+00:00",
+   "Mercado Livre|GVMEL1": "2026-12-18T15:00:05+00:00"
   },
   "ligado": true
  },
