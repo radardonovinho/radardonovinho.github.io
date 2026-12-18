@@ -263,10 +263,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIYR": "2026-12-09T18:00:06+00:00",
-   "Mercado Livre|MELI1P": "2026-12-09T18:00:06+00:00",
-   "Mercado Livre|MODA": "2026-12-09T18:00:58+00:00",
-   "Mercado Livre|ELETROS": "2026-12-09T18:00:58+00:00",
    "Mercado Livre|VEMPROMELI": "2026-12-09T19:21:31+00:00",
    "KaBuM!|R2L2": "2026-12-09T20:53:05+00:00",
    "KaBuM!|PLAYER2": "2026-12-09T20:52:26+00:00",
@@ -714,7 +710,10 @@
    "|USEM": "2026-12-12T16:17:55+00:00",
    "|PERCAM": "2026-12-12T16:17:55+00:00",
    "|PRECISANDO": "2026-12-12T16:17:55+00:00",
-   "Mercado Livre|TOYSPLUS10": "2026-12-12T21:22:42+00:00"
+   "Mercado Livre|TOYSPLUS10": "2026-12-12T21:22:42+00:00",
+   "Mercado Livre|MELI427": "2026-12-18T18:00:08+00:00",
+   "Mercado Livre|VSUIKEN": "2026-12-18T18:00:08+00:00",
+   "Mercado Livre|OFERTANATAL": "2026-12-18T18:00:08+00:00"
   },
   "ligado": true
  },
