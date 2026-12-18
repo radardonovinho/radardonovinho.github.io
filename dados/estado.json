@@ -263,7 +263,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIFY": "2026-12-09T16:00:33+00:00",
    "Mercado Livre|TOYSPLUS10": "2026-12-09T16:34:13+00:00",
    "Mercado Livre|FAVORITO15": "2026-12-09T16:53:46+00:00",
    "Mercado Livre|VESTIDOSMELI": "2026-12-09T17:36:20+00:00",
@@ -715,7 +714,9 @@
    "Mercado Livre|MELIMAISTEMTEC": "2026-12-18T14:13:04+00:00",
    "Mercado Livre|B8MELI": "2026-12-18T15:00:12+00:00",
    "Mercado Livre|TGHMELI": "2026-12-18T15:00:05+00:00",
-   "Mercado Livre|GVMEL1": "2026-12-18T15:00:05+00:00"
+   "Mercado Livre|GVMEL1": "2026-12-18T15:00:05+00:00",
+   "Amazon|CASANATAL40": "2026-12-12T12:13:30+00:00",
+   "AliExpress|LIBRETX1T": "2026-12-12T01:34:21+00:00"
   },
   "ligado": true
  },
