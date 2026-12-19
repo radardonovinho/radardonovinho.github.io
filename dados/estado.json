@@ -264,11 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|OFFHOJE": "2026-12-10T12:00:42+00:00",
-   "Mercado Livre|HORADAPROMO": "2026-12-10T12:00:42+00:00",
-   "Mercado Livre|MELI2Z": "2026-12-10T12:00:03+00:00",
-   "Mercado Livre|MELI4A": "2026-12-10T12:00:03+00:00",
-   "Mercado Livre|MELIXD": "2026-12-10T12:00:03+00:00",
    "Mercado Livre|BENEFICIONOML": "2026-12-10T12:11:58+00:00",
    "Mercado Livre|ECONOMIANOAPP": "2026-12-10T12:11:58+00:00",
    "Mercado Livre|POUPAAGORA35": "2026-12-10T12:11:58+00:00",
@@ -717,7 +712,10 @@
    "Mercado Livre|QUEM": "2026-12-12T03:04:29+00:00",
    "Mercado Livre|CONTA": "2026-12-12T03:04:29+00:00",
    "Amazon|SEUNATAL": "2026-12-12T13:28:58+00:00",
-   "Mercado Livre|VALEAGORA35": "2026-12-12T19:04:33+00:00"
+   "Mercado Livre|VALEAGORA35": "2026-12-12T19:04:33+00:00",
+   "Mercado Livre|DHIEBAK": "2026-12-19T12:00:08+00:00",
+   "Mercado Livre|WHJEURB": "2026-12-19T12:00:08+00:00",
+   "Mercado Livre|SJBFJGK": "2026-12-19T12:00:08+00:00"
   },
   "ligado": true
  },
