@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|VALEAGORA35": "2026-12-10T11:52:22+00:00",
    "Mercado Livre|OFFHOJE": "2026-12-10T12:00:42+00:00",
    "Mercado Livre|HORADAPROMO": "2026-12-10T12:00:42+00:00",
    "Mercado Livre|MELI2Z": "2026-12-10T12:00:03+00:00",
@@ -716,7 +715,8 @@
    "Mercado Livre|SALVOU": "2026-12-19T03:00:57+00:00",
    "Mercado Livre|BHDJEBU": "2026-12-19T03:00:16+00:00",
    "Mercado Livre|QUEM": "2026-12-12T03:04:29+00:00",
-   "Mercado Livre|CONTA": "2026-12-12T03:04:29+00:00"
+   "Mercado Livre|CONTA": "2026-12-12T03:04:29+00:00",
+   "Amazon|SEUNATAL": "2026-12-12T13:28:58+00:00"
   },
   "ligado": true
  },
