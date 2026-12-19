@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|ZFMELI": "2026-12-10T03:00:14+00:00",
    "Shopee|12SH0P3312": "2026-12-10T11:07:23+00:00",
    "Mercado Livre|VALEAGORA35": "2026-12-10T11:52:22+00:00",
    "Mercado Livre|OFFHOJE": "2026-12-10T12:00:42+00:00",
@@ -715,7 +714,12 @@
    "Magalu|INFLU100": "2026-12-12T13:15:23+00:00",
    "Magalu|INFLU200": "2026-12-12T13:15:23+00:00",
    "Amazon|YOPROQUINZE": "2026-12-18T22:47:52+00:00",
-   "Amazon|CURTENATAL": "2026-12-12T09:52:48+00:00"
+   "Amazon|CURTENATAL": "2026-12-12T09:52:48+00:00",
+   "Mercado Livre|ATIVOU": "2026-12-19T03:00:57+00:00",
+   "Mercado Livre|SALVOU": "2026-12-19T03:00:57+00:00",
+   "Mercado Livre|BHDJEBU": "2026-12-19T03:00:16+00:00",
+   "Mercado Livre|QUEM": "2026-12-12T03:04:29+00:00",
+   "Mercado Livre|CONTA": "2026-12-12T03:04:29+00:00"
   },
   "ligado": true
  },
