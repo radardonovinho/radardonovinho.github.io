@@ -264,10 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|TDMELI": "2026-12-10T18:00:09+00:00",
-   "Mercado Livre|LYMELI": "2026-12-10T18:00:09+00:00",
-   "Mercado Livre|12PETSHOP12": "2026-12-10T18:01:59+00:00",
-   "Mercado Livre|CASA": "2026-12-10T18:01:02+00:00",
    "Mercado Livre|PLANETA12": "2026-12-10T19:16:37+00:00",
    "Shopee|CUP0M1212SH0PEE": "2026-12-10T19:30:30+00:00",
    "Magalu|INFLU120": "2026-12-10T21:40:00+00:00",
@@ -535,7 +531,6 @@
    "Mercado Livre|JMELIL18": "2026-12-16T12:00:04+00:00",
    "Mercado Livre|M26ELI": "2026-12-16T12:00:04+00:00",
    "Mercado Livre|SHJDMEL17": "2026-12-16T12:00:04+00:00",
-   "Mercado Livre|ESPORTES": "2026-12-10T18:01:02+00:00",
    "Magalu|INFLU300": "2026-12-12T13:15:23+00:00",
    "Mercado Livre|DESCONTOEXTRA": "2026-12-16T13:17:14+00:00",
    "Mercado Livre|OFERTANAMAO30": "2026-12-16T13:17:14+00:00",
@@ -703,7 +698,10 @@
    "Mercado Livre|MELIGARANTEHOJE": "2026-12-19T14:25:04+00:00",
    "AliExpress|TDP6": "2026-12-12T21:47:22+00:00",
    "AliExpress|TDP5": "2026-12-12T21:44:43+00:00",
-   "Mercado Livre|MELIGARANTE35": "2026-12-12T19:04:33+00:00"
+   "Mercado Livre|MELIGARANTE35": "2026-12-12T19:04:33+00:00",
+   "Mercado Livre|MELI63N": "2026-12-19T18:00:06+00:00",
+   "Mercado Livre|MEL1POK": "2026-12-19T18:00:06+00:00",
+   "Mercado Livre|JSDNFIR": "2026-12-19T18:00:06+00:00"
   },
   "ligado": true
  },
