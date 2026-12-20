@@ -264,8 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|GBMELI": "2026-12-11T18:00:07+00:00",
-   "Mercado Livre|CELULARES": "2026-12-11T18:00:44+00:00",
    "KaBuM!|12DO12INTEL": "2026-12-11T18:11:23+00:00",
    "KaBuM!|30NINTENDO": "2026-12-11T18:15:15+00:00",
    "Shopee|LOVI1212": "2026-12-11T18:28:48+00:00",
@@ -654,7 +652,8 @@
    "AliExpress|TDP2": "2026-12-13T12:46:14+00:00",
    "Amazon|CC15": "2026-12-17T22:02:19+00:00",
    "Mercado Livre|MELIIO": "2026-12-20T15:00:12+00:00",
-   "Mercado Livre|IDEIAS": "2026-12-18T18:01:43+00:00"
+   "Mercado Livre|IDEIAS": "2026-12-18T18:01:43+00:00",
+   "Mercado Livre|AJMELI": "2026-12-20T18:00:38+00:00"
   },
   "ligado": true
  },
