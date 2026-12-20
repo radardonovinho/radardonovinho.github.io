@@ -264,9 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|X0MELI": "2026-12-11T12:00:11+00:00",
-   "Mercado Livre|FRMELI": "2026-12-11T12:00:11+00:00",
-   "Mercado Livre|F8MELI": "2026-12-11T12:00:11+00:00",
    "Mercado Livre|MELIMAIS": "2026-12-11T13:00:04+00:00",
    "Shopee|H0H0H035": "2026-12-11T13:00:26+00:00",
    "Mercado Livre|COMPREPORMENOS": "2026-12-11T14:03:09+00:00",
@@ -677,7 +674,9 @@
    "Mercado Livre|MINUTOS": "2026-12-14T02:50:15+00:00",
    "Mercado Livre|CAVSHCJ": "2026-12-20T03:00:04+00:00",
    "Mercado Livre|ENTREGAS": "2026-12-14T18:01:54+00:00",
-   "Mercado Livre|MELI": "2026-12-16T12:08:28+00:00"
+   "Mercado Livre|MELI": "2026-12-16T12:08:28+00:00",
+   "Mercado Livre|6LMELI": "2026-12-20T12:00:09+00:00",
+   "Mercado Livre|MELI36": "2026-12-20T12:00:09+00:00"
   },
   "ligado": true
  },
