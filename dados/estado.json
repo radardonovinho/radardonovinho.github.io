@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Shopee|SH0PROM0CS": "2026-12-12T15:47:29+00:00",
    "Shopee|70OFFN01212": "2026-12-12T16:00:27+00:00",
    "Mercado Livre|XQMELIMAIS": "2026-12-12T16:00:05+00:00",
    "Mercado Livre|MEL10NK": "2026-12-12T16:00:05+00:00",
@@ -593,7 +592,8 @@
    "Mercado Livre|1WMELI": "2026-12-21T15:00:08+00:00",
    "Shopee|C4PRIC0RN10": "2026-12-21T15:00:46+00:00",
    "Shopee|D0Z3D0Z3": "2026-12-17T03:02:34+00:00",
-   "Amazon|15MARVEL": "2026-12-15T14:40:31+00:00"
+   "Amazon|15MARVEL": "2026-12-15T14:40:31+00:00",
+   "Amazon|BEBIDAS15OFF": "2026-12-17T22:02:19+00:00"
   },
   "ligado": true
  },
