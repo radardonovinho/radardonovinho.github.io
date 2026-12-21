@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "|PERUNATAL": "2026-12-12T12:12:16+00:00",
    "Mercado Livre|OFERTAJA30": "2026-12-12T12:18:22+00:00",
    "Shopee|PR3SENT31212SH0": "2026-12-12T12:42:38+00:00",
    "Shopee|NASH0COMPENSAF": "2026-12-12T13:00:39+00:00",
@@ -614,7 +613,8 @@
    "Mercado Livre|CONTA": "2026-12-19T03:00:57+00:00",
    "Amazon|PRIMEELETRO": "2026-12-14T14:26:10+00:00",
    "Mercado Livre|MELI3E": "2026-12-21T12:00:08+00:00",
-   "Mercado Livre|JCMELI": "2026-12-21T12:00:08+00:00"
+   "Mercado Livre|JCMELI": "2026-12-21T12:00:08+00:00",
+   "Shopee|RENOVADOS": "2026-12-18T12:00:44+00:00"
   },
   "ligado": true
  },
