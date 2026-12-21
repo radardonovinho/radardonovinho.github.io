@@ -265,7 +265,6 @@
  "_cupons": {
   "vistos": {
    "Mercado Livre|EUCERINVIP10": "2026-12-12T13:24:41+00:00",
-   "Shopee|F3ST4D3PR3C0": "2026-12-12T13:21:10+00:00",
    "Mercado Livre|MODA1212": "2026-12-12T13:30:08+00:00",
    "Shopee|YOPR010OFF": "2026-12-12T13:41:24+00:00",
    "Mercado Livre|BELEZA15": "2026-12-12T13:54:35+00:00",
@@ -601,7 +600,10 @@
    "Mercado Livre|MELI3E": "2026-12-21T12:00:08+00:00",
    "Mercado Livre|JCMELI": "2026-12-21T12:00:08+00:00",
    "Shopee|RENOVADOS": "2026-12-18T12:00:44+00:00",
-   "Shopee|T0PM3M3S": "2026-12-21T13:01:00+00:00"
+   "Shopee|T0PM3M3S": "2026-12-21T13:01:00+00:00",
+   "Magalu|INFLU300": "2026-12-18T20:28:04+00:00",
+   "Magalu|INFLU100": "2026-12-18T20:00:26+00:00",
+   "Magalu|INFLU200": "2026-12-18T20:00:26+00:00"
   },
   "ligado": true
  },
