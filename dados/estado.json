@@ -264,9 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIHOJE": "2026-12-12T18:00:09+00:00",
-   "Mercado Livre|TQMELI1": "2026-12-12T18:00:05+00:00",
-   "Shopee|3C0N0M1Z4R20": "2026-12-12T18:00:35+00:00",
    "Mercado Livre|BELEZA": "2026-12-12T18:06:02+00:00",
    "Shopee|VOLTANDO": "2026-12-12T18:18:40+00:00",
    "Mercado Livre|BEAUTY10": "2026-12-12T18:26:20+00:00",
@@ -574,7 +571,10 @@
    "Shopee|C4PRIC0RN10": "2026-12-21T15:00:46+00:00",
    "Shopee|D0Z3D0Z3": "2026-12-17T03:02:34+00:00",
    "Amazon|15MARVEL": "2026-12-15T14:40:31+00:00",
-   "Amazon|BEBIDAS15OFF": "2026-12-17T22:02:19+00:00"
+   "Amazon|BEBIDAS15OFF": "2026-12-17T22:02:19+00:00",
+   "Mercado Livre|ICMELI": "2026-12-21T18:00:09+00:00",
+   "Mercado Livre|MELITD": "2026-12-21T18:00:09+00:00",
+   "Amazon|TERMICOS15": "2026-12-17T22:02:19+00:00"
   },
   "ligado": true
  },
