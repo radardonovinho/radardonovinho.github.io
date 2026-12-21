@@ -264,8 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Shopee|5D3D3SC0NT0": "2026-12-12T14:00:17+00:00",
-   "Mercado Livre|OFERTAHOJE": "2026-12-12T14:00:08+00:00",
    "Shopee|L0REIMPROT4": "2026-12-12T14:07:03+00:00",
    "Mercado Livre|SHARK10": "2026-12-12T14:20:10+00:00",
    "Mercado Livre|NINJA10": "2026-12-12T14:19:22+00:00",
@@ -599,7 +597,8 @@
    "Mercado Livre|CUPOMNAHORA25": "2026-12-21T13:31:29+00:00",
    "Mercado Livre|DESCONTOEXTRA25": "2026-12-21T13:31:29+00:00",
    "Mercado Livre|CUPOMESPECIAL25": "2026-12-21T13:31:29+00:00",
-   "Mercado Livre|DESCONTOEXTRA30": "2026-12-21T13:31:29+00:00"
+   "Mercado Livre|DESCONTOEXTRA30": "2026-12-21T13:31:29+00:00",
+   "Shopee|SH0F3L1ZN4TAL": "2026-12-21T13:56:23+00:00"
   },
   "ligado": true
  },
