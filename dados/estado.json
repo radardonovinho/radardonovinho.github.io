@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIS0": "2026-12-13T18:00:23+00:00",
    "Mercado Livre|MELIOFF18": "2026-12-13T18:29:36+00:00",
    "Mercado Livre|MELI21": "2026-12-13T22:00:07+00:00",
    "Mercado Livre|RNMELI": "2026-12-13T22:00:07+00:00",
@@ -526,7 +525,11 @@
    "Mercado Livre|41MELI": "2026-12-22T15:00:06+00:00",
    "Mercado Livre|PROJETO": "2026-12-22T15:04:03+00:00",
    "Mercado Livre|PRECOSPECIALML25": "2026-12-22T17:21:38+00:00",
-   "Mercado Livre|OFERTAMELI30": "2026-12-22T17:21:38+00:00"
+   "Mercado Livre|OFERTAMELI30": "2026-12-22T17:21:38+00:00",
+   "Mercado Livre|BELEZA": "2026-12-22T18:01:04+00:00",
+   "Mercado Livre|1MELIW": "2026-12-22T18:00:09+00:00",
+   "Mercado Livre|MELIJFT": "2026-12-22T18:00:09+00:00",
+   "Mercado Livre|LVMELI": "2026-12-22T18:00:09+00:00"
   },
   "ligado": true
  },
