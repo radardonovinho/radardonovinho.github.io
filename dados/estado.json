@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|80OFF": "2026-12-13T12:02:31+00:00",
    "Mercado Livre|VANTAGEMHOJE": "2026-12-13T12:10:27+00:00",
    "Mercado Livre|CONFEREAPROMO": "2026-12-13T12:14:42+00:00",
    "Mercado Livre|50OFF": "2026-12-13T12:14:42+00:00",
@@ -535,7 +534,9 @@
    "Mercado Livre|LEVEAGORA35": "2026-12-14T22:22:45+00:00",
    "Shopee|COPIE": "2026-12-14T20:55:03+00:00",
    "Shopee|COLE": "2026-12-14T20:55:03+00:00",
-   "Mercado Livre|RESGATEM": "2026-12-16T22:01:21+00:00"
+   "Mercado Livre|RESGATEM": "2026-12-16T22:01:21+00:00",
+   "Mercado Livre|BEAUTY20": "2026-12-22T12:00:39+00:00",
+   "Mercado Livre|MELI5L": "2026-12-22T12:00:04+00:00"
   },
   "ligado": true
  },
