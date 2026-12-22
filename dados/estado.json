@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|MELIRC": "2026-12-13T00:00:11+00:00",
    "Shopee|NATALBR50": "2026-12-13T02:02:41+00:00",
    "Mercado Livre|MELI85": "2026-12-13T03:00:09+00:00",
    "Mercado Livre|MELI8T": "2026-12-13T12:00:08+00:00",
@@ -461,7 +460,6 @@
    "Mercado Livre|SJBFJGK": "2026-12-19T12:00:08+00:00",
    "Mercado Livre|POUPAAGORA15": "2026-12-19T13:02:31+00:00",
    "Mercado Livre|MELIGARANTE15": "2026-12-19T13:06:52+00:00",
-   "AliExpress|TDP4": "2026-12-12T23:58:39+00:00",
    "Mercado Livre|EDJKF88": "2026-12-19T15:00:10+00:00",
    "Mercado Livre|IDMELI357": "2026-12-19T15:00:10+00:00",
    "Mercado Livre|BDNUJEN": "2026-12-19T15:00:10+00:00",
@@ -541,7 +539,8 @@
    "KaBuM!|NATALZAF12": "2026-12-21T18:49:45+00:00",
    "Mercado Livre|LEVEAGORA35": "2026-12-14T22:22:45+00:00",
    "Shopee|COPIE": "2026-12-14T20:55:03+00:00",
-   "Shopee|COLE": "2026-12-14T20:55:03+00:00"
+   "Shopee|COLE": "2026-12-14T20:55:03+00:00",
+   "Mercado Livre|RESGATEM": "2026-12-16T22:01:21+00:00"
   },
   "ligado": true
  },
