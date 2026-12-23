@@ -264,10 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|VALEHOJEMELI": "2026-12-14T12:00:56+00:00",
-   "Mercado Livre|CORREAQUI": "2026-12-14T12:00:35+00:00",
-   "Mercado Livre|MELIRO": "2026-12-14T12:00:15+00:00",
-   "Mercado Livre|0HMELI": "2026-12-14T12:00:15+00:00",
    "Shopee|PR3S3NT3D3Z3MBR0": "2026-12-14T13:23:01+00:00",
    "KaBuM!|GABINETE15": "2026-12-14T13:22:12+00:00",
    "KaBuM!|DISCORDNATAL": "2026-12-14T13:36:12+00:00",
@@ -523,7 +519,9 @@
    "Mercado Livre|MINUTOS": "2026-12-19T02:25:27+00:00",
    "Shopee|F1N4LD04N0SH0": "2026-12-23T03:04:31+00:00",
    "|GVGTEC": "2026-12-16T21:05:26+00:00",
-   "|BR20": "2026-12-16T21:05:26+00:00"
+   "|BR20": "2026-12-16T21:05:26+00:00",
+   "Shopee|ESQUENTA": "2026-12-23T12:01:01+00:00",
+   "Mercado Livre|MELILI": "2026-12-23T12:00:07+00:00"
   },
   "ligado": true
  },
