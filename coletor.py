@@ -1484,6 +1484,7 @@ def verificar_alertas(indice, estado, cupons=None):
 
 # ---------------------------------------------------------------- canal público no Telegram
 ARQ_CANAL = RAIZ / "canal-telegram.txt"   # uma linha com o @ do canal, por exemplo @radardonovinho
+ARQ_CANAL_TOP = RAIZ / "canal-top.txt"   # canal só com as promoções TOP (por exemplo @radartopnovinho)
 POSTS_CANAL_POR_RODADA = 12   # a coleta roda a cada 5 min: o que passar disso vai na próxima
 CUPONS_CANAL_POR_RODADA = 10
 JANELA_CANAL = timedelta(minutes=45)   # só repassa oferta fresca, postada nos canais há pouco tempo
@@ -1533,6 +1534,10 @@ def postar_no_canal(indice, cupons, estado, token, agora, site, pular=None, com_
                   if l.strip() and not l.strip().startswith("#")), "")
     if not canal:
         return
+    canal_top = ""
+    if ARQ_CANAL_TOP.exists():
+        canal_top = next((l.strip() for l in ARQ_CANAL_TOP.read_text(encoding="utf-8").splitlines()
+                          if l.strip() and not l.strip().startswith("#")), "")
     reg = estado.setdefault("_canal", {})
     ofertas, vistos = reg.setdefault("ofertas", {}), reg.setdefault("cupons", {})
     primeira_vez = reg.get("canal") != canal
@@ -1588,6 +1593,12 @@ def postar_no_canal(indice, cupons, estado, token, agora, site, pular=None, com_
             enviar_com_foto(token, canal, p.get("foto", ""), texto, parse_mode="HTML")
             ofertas[p["id"]] = {"preco": preco, "quando": agora.isoformat()}
             print(f"canal: oferta postada ({p['nome'][:50]})")
+            if v == "top" and canal_top:
+                try:
+                    enviar_com_foto(token, canal_top, p.get("foto", ""), texto, parse_mode="HTML")
+                    print(f"canal top: oferta postada ({p['nome'][:50]})")
+                except requests.RequestException as erro:
+                    print(f"canal top: falha ao postar no {canal_top} ({erro})", file=sys.stderr)
         except requests.RequestException as erro:
             print(f"canal: falha ao postar no {canal} ({erro}). O robô é administrador do canal?", file=sys.stderr)
             return
