@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|A9MELI": "2026-12-14T15:00:05+00:00",
    "Mercado Livre|OFERTAEXCLUSIVAML25": "2026-12-14T17:00:25+00:00",
    "Mercado Livre|CUPOMDISPONIVEL30": "2026-12-14T17:00:25+00:00",
    "Mercado Livre|OPAECONOMIZEI": "2026-12-14T17:32:54+00:00",
@@ -518,7 +517,8 @@
    "Mercado Livre|ECONOMIACOMMELI25": "2026-12-23T13:20:22+00:00",
    "Mercado Livre|AQUITEMCUPOM22": "2026-12-23T13:20:22+00:00",
    "Shopee|5D3Z25UP": "2026-12-23T14:02:15+00:00",
-   "Amazon|PRIMEELETRO": "2026-12-16T15:50:22+00:00"
+   "Amazon|PRIMEELETRO": "2026-12-16T15:50:22+00:00",
+   "Mercado Livre|OXMELI": "2026-12-23T15:00:07+00:00"
   },
   "ligado": true
  },
