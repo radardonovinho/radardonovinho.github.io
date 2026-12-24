@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Amazon|GEEK": "2026-12-15T14:43:22+00:00",
    "Mercado Livre|3WMELI": "2026-12-15T15:00:06+00:00",
    "Mercado Livre|XEMELI": "2026-12-15T15:00:06+00:00",
    "Mercado Livre|LEVEAGORA30": "2026-12-15T16:35:08+00:00",
@@ -508,7 +507,8 @@
    "AliExpress|IFPKB8UP": "2026-12-17T01:32:11+00:00",
    "Mercado Livre|MELIGE": "2026-12-24T03:00:08+00:00",
    "Mercado Livre|MELI8W": "2026-12-24T12:00:03+00:00",
-   "KaBuM!|NATALZF12": "2026-12-24T12:06:57+00:00"
+   "KaBuM!|NATALZF12": "2026-12-24T12:06:57+00:00",
+   "Amazon|15MARVEL": "2026-12-17T18:30:32+00:00"
   },
   "ligado": true
  },
