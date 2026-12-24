@@ -264,8 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|Z2MELI": "2026-12-15T18:00:07+00:00",
-   "Mercado Livre|MELIRH": "2026-12-15T18:00:07+00:00",
    "Mercado Livre|MELIMAISTECH": "2026-12-16T12:00:43+00:00",
    "Mercado Livre|JMELIL18": "2026-12-16T12:00:04+00:00",
    "Mercado Livre|M26ELI": "2026-12-16T12:00:04+00:00",
@@ -505,7 +503,8 @@
    "Amazon|15MARVEL": "2026-12-17T18:30:32+00:00",
    "Mercado Livre|MELI8J": "2026-12-24T15:00:11+00:00",
    "Mercado Livre|7WMELI": "2026-12-24T15:00:11+00:00",
-   "KaBuM!|TIOLOGAN": "2026-12-18T21:18:12+00:00"
+   "KaBuM!|TIOLOGAN": "2026-12-18T21:18:12+00:00",
+   "Mercado Livre|MELIWE": "2026-12-24T18:00:15+00:00"
   },
   "ligado": true
  },
