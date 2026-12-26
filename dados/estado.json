@@ -264,7 +264,6 @@
  },
  "_cupons": {
   "vistos": {
-   "|THEO10": "2026-12-17T19:08:49+00:00",
    "Mercado Livre|VICHY15OFF": "2026-12-17T20:09:11+00:00",
    "Mercado Livre|LAROCHE15OFF": "2026-12-17T20:09:11+00:00",
    "Mercado Livre|CERAVE15OFF": "2026-12-17T20:09:11+00:00",
@@ -435,7 +434,9 @@
    "Mercado Livre|ATIVO": "2026-12-23T22:01:30+00:00",
    "AliExpress|IFPBDQ1L": "2026-12-19T14:39:34+00:00",
    "Shopee|DEZESPORTE15OFF": "2026-12-21T17:00:46+00:00",
-   "Mercado Livre|PROTETORSOLAR": "2026-12-21T12:45:21+00:00"
+   "Mercado Livre|PROTETORSOLAR": "2026-12-21T12:45:21+00:00",
+   "Shopee|COPIE": "2026-12-21T13:01:16+00:00",
+   "Shopee|COLE": "2026-12-21T13:01:16+00:00"
   },
   "ligado": true
  },
