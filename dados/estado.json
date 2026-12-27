@@ -266,9 +266,6 @@
  },
  "_cupons": {
   "vistos": {
-   "Mercado Livre|B8MELI": "2026-12-18T15:00:12+00:00",
-   "Mercado Livre|TGHMELI": "2026-12-18T15:00:05+00:00",
-   "Mercado Livre|GVMEL1": "2026-12-18T15:00:05+00:00",
    "Mercado Livre|MELI427": "2026-12-18T18:00:08+00:00",
    "Mercado Livre|VSUIKEN": "2026-12-18T18:00:08+00:00",
    "Mercado Livre|OFERTANATAL": "2026-12-18T18:00:08+00:00",
@@ -422,7 +419,8 @@
    "Mercado Livre|MODA": "2026-12-21T18:01:07+00:00",
    "Shopee|EVENTO": "2026-12-23T12:01:01+00:00",
    "Mercado Livre|MELIL9": "2026-12-27T12:00:29+00:00",
-   "Shopee|RENOVADOS": "2026-12-23T12:01:01+00:00"
+   "Shopee|RENOVADOS": "2026-12-23T12:01:01+00:00",
+   "Mercado Livre|MELIOI": "2026-12-27T15:00:06+00:00"
   },
   "ligado": true
  },
